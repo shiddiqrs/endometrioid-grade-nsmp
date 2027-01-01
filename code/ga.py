@@ -17,7 +17,7 @@ def box(x,y,w,h,head):
     bg.text(x+0.08,y+h-0.15,head,fontsize=8.6,fontweight="bold",va="center",ha="left",color=K)
 def arr(x0,x1,y):
     bg.add_patch(FancyArrowPatch((x0,y),(x1,y),arrowstyle="-|>",mutation_scale=10,lw=1.3,color=K))
-bg.text(0.15,H-0.2,"High-grade endometrioid carcinoma: a proliferative, hormone receptor-low state",fontsize=10.4,fontweight="bold",color=ACC,va="center")
+bg.text(0.15,H-0.2,"Analysis code and processed tables for a TCGA/CPTAC study of endometrioid endometrial carcinoma grade",fontsize=8.5,fontweight="bold",color=ACC,va="center")
 bg.plot([0.15,W-0.15],[H-0.42,H-0.42],color=ACC,lw=0.8)
 # panels
 y0,h=0.95,2.8; w=2.3

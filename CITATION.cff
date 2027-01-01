@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these data, please cite this software and the associated manuscript (under review at Current Molecular Medicine)."
-title: "Proliferative and Hormone Receptor-Low Transcriptional State of High-Grade Endometrioid Endometrial Carcinoma"
+title: "Analysis code and processed tables for a TCGA/CPTAC study of endometrioid endometrial carcinoma grade"
 type: software
 authors:
   - family-names: Shidiq

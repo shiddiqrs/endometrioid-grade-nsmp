@@ -1,12 +1,10 @@
-# Proliferative and Hormone Receptor-Low Transcriptional State of High-Grade Endometrioid Endometrial Carcinoma
+# Analysis code and processed tables for a TCGA/CPTAC study of endometrioid endometrial carcinoma grade
 
 Achmad Shidiq and Pupun Lufianti.
 
 ## Summary
 
-Analysis code (R and Python) and processed result tables for the manuscript 'Proliferative and Hormone Receptor-Low Transcriptional State of High-Grade Endometrioid Endometrial Carcinoma'. Raw data are public (GDC, cBioPortal, GEO, PDC); see the Availability of Data and Materials section. The scripts have been updated to use portable paths, as described below.
-
-This exploratory study compares grade 3 with grade 1–2 endometrioid endometrial carcinoma, with discovery in TCGA copy-number-low tumours (the TCGA counterpart of no specific molecular profile, NSMP). The analysis identified 690 differentially expressed genes. Grade 3 tumours showed a proliferative programme and lower estrogen- and progesterone-receptor expression. The repository also contains protein-level analyses, a four-cohort meta-analysis, survival analyses and tests of whether marker panels can enrich for NSMP-type tumours.
+Analysis code (R/Python) and processed summary tables for a secondary bioinformatic analysis of public TCGA, CPTAC and GEO endometrial carcinoma data comparing histological grades. The public sources also include GDC, cBioPortal and PDC data. See code/ for scripts and tables/ for processed outputs.
 
 ## Data sources
 
@@ -16,9 +14,9 @@ All source data are public and de-identified.
 |---|---|
 | TCGA-UCEC clinical data, PanCancer Atlas subtypes and RSEM expression | [cBioPortal: Uterine Corpus Endometrial Carcinoma, TCGA PanCancer Atlas](https://www.cbioportal.org/study/summary?id=ucec_tcga_pan_can_atlas_2018) (study `ucec_tcga_pan_can_atlas_2018`) |
 | TCGA-UCEC RNA-seq counts (STAR) and FIGO stage | [GDC: TCGA-UCEC](https://portal.gdc.cancer.gov/projects/TCGA-UCEC) |
-| GSE17025 microarray cohort (79 stage I tumours) | [GEO GSE17025](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17025) |
-| expO microarray cohort (82 tumours) | [GEO GSE2109](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE2109) |
-| GSE24537 microarray cohort (11 grade 3 and 11 grade 1 tumours) | [GEO GSE24537](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE24537) |
+| GSE17025 microarray cohort | [GEO GSE17025](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17025) |
+| expO microarray cohort | [GEO GSE2109](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE2109) |
+| GSE24537 microarray cohort | [GEO GSE24537](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE24537) |
 | GSE115810, reported in the manuscript but not pooled | [GEO GSE115810](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115810) |
 | CPTAC-3 RNA-seq, mutations and copy-number segments | [GDC: CPTAC-3](https://portal.gdc.cancer.gov/projects/CPTAC-3) |
 | CPTAC-3 proteome | [PDC000125](https://pdc.cancer.gov/pdc/study/PDC000125) |
@@ -193,7 +191,7 @@ Figure 1 can be drawn directly with `python code/fig1_v3.py`. Figure 4 can be dr
 
 Manuscript under review at Current Molecular Medicine.
 
-Shidiq A, Lufianti P. Proliferative and Hormone Receptor-Low Transcriptional State of High-Grade Endometrioid Endometrial Carcinoma. Version 1.0.0. See also [CITATION.cff](CITATION.cff).
+Shidiq A, Lufianti P. Analysis code and processed tables for a TCGA/CPTAC study of endometrioid endometrial carcinoma grade. Version 1.0.0. See also [CITATION.cff](CITATION.cff).
 
 ## License
 
