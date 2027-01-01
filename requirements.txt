@@ -1,0 +1,12 @@
+# Python 3.12 was reported in the manuscript.
+# Only PyDESeq2 has a recorded package version; PyDESeq2 was used for the
+# initial analyses and is not imported by the deposited scripts.
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+scikit-learn
+lifelines
+gseapy
+# pydeseq2==0.7.0

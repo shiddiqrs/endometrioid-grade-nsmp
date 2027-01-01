@@ -1,0 +1,11 @@
+Model,n (G3),padj<0.05,DEGs (R),shared with main,% of main,LFC r,Wald rho,same dir.,DHRS2,RBP4,stat r vs PyDESeq2
+"Age only (no stage), n=137",137 (24),2069,748,634,92%,0.96,0.99,100.0%,+6.18 (FDR 2e-43),+3.13 (FDR nan),1.0
+Excluding 9 flagged samples,130 (22),2444,901,596,87%,0.92,0.96,100.0%,+4.21 (FDR 5e-20),+3.25 (FDR 6e-10),1.0
+Excluding TP53-/POLE-mutated tumours (and 3 outliers),128 (21),1105,535,486,71%,0.94,0.98,100.0%,+4.21 (FDR 1e-16),+3.35 (FDR 6e-09),1.0
+Tissue source site as covariate (all samples),136 (24),1292,516,448,65%,0.9,0.96,100.0%,+4.78 (FDR 2e-22),+0.90 (FDR 2e-02),1.0
+"Site covariate, G3-only sites (AJ, EO) excluded",129 (17),1078,570,374,55%,0.79,0.86,100.0%,+4.03 (FDR 1e-12),+2.09 (FDR 2e-04),1.0
++ marker-based stromal score,136 (24),1438,653,525,76%,0.93,0.95,100.0%,+5.10 (FDR 4e-25),+3.10 (FDR 4e-09),1.0
++ PanglaoDB ssGSEA stromal score,136 (24),1503,665,514,74%,0.92,0.94,100.0%,+5.15 (FDR 3e-25),+3.27 (FDR 3e-10),1.0
++ Azimuth ssGSEA stromal score,136 (24),1610,689,529,77%,0.92,0.94,100.0%,+5.06 (FDR 2e-24),+3.19 (FDR 5e-10),1.0
+"CPTAC-3 non-CN-high, subtype only (n=187)",187 (27),2950,1336,1183,81%,0.96,0.96,100.0%,+3.00 (FDR nan),n/a,1.0
+"CPTAC-3 all endometrioid, complete cases (n=216)",216 (48),4112,1560,986,68%,0.86,0.88,100.0%,+1.15 (FDR 1e-02),+0.17 (FDR 2e-01),1.0

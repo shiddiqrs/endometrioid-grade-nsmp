@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite this software and the associated manuscript (under review at Current Molecular Medicine)."
+title: "Proliferative and Hormone Receptor-Low Transcriptional State of High-Grade Endometrioid Endometrial Carcinoma"
+type: software
+authors:
+  - family-names: Shidiq
+    given-names: Achmad
+    orcid: "https://orcid.org/0009-0003-9351-9898"
+    affiliation: "Research Center for Preclinical and Clinical Medicine, National Research and Innovation Agency (BRIN), Indonesia"
+  - family-names: Lufianti
+    given-names: Pupun
+    orcid: "https://orcid.org/0009-0005-2443-2304"
+    affiliation: "Department of Anatomical Pathology, Faculty of Medicine, Universitas Padjadjaran / Dr. Hasan Sadikin General Hospital, Bandung, Indonesia"
+version: 1.0.0
+date-released: 2027-01-01
+repository-code: "https://github.com/shiddiqrs/endometrioid-grade-nsmp"
+license: MIT
+keywords:
+  - endometrial cancer
+  - bioinformatics
+  - transcriptomics
+  - proteomics
+  - TCGA
+  - CPTAC

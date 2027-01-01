@@ -1,0 +1,8 @@
+Cohort,Platform / data,n analysed,Grade G1 / G2 / G3,Stage,Molecular subtype,Notes
+"TCGA-UCEC, CN-low endometrioid (discovery)",RNA-seq (Illumina; GDC STAR counts),136,54 / 58 / 24,I 104; II-IV 32,TCGA label CN-low (NSMP-equivalent),Age- and stage-adjusted DESeq2; 3 outlier samples removed
+"CPTAC-3 UCEC, non-CN-high endometrioid",RNA-seq (GDC STAR counts); proteome and phosphoproteome (PDC) for 94 tumours,178 (complete cases; 187 with G1-G3),64 / 96 / 27 (n = 187),I vs II-IV (complete cases),"Estimated from mutation and copy-number data: NSMP-like 92, hypermutated 78, ambiguous 8",Subtype estimated by us; only 4 NSMP-like G3 tumours
+"GSE17025, stage I endometrioid","Affymetrix U133 Plus 2 (laser capture, scrape and other preparations)",79,30 / 33 / 16,All stage I,Not available,Moderated t-test adjusted for sample preparation
+"expO (GSE2109), uterine endometrioid",Affymetrix U133 Plus 2,82,17 / 41 / 24,Available for 74 (I vs II-IV),Not available,Tissue bank; ER/PR fields empty for uterine samples
+"GSE24537, early-stage endometrioid adenocarcinoma",Illumina HT-12 v3,22,11 / 0 / 11,Early stage,Not available,Only G1 and G3; probes with low expression removed
+"GSE115810 (reported, not pooled)",Affymetrix U133A,24,7 / 11 / 6,Not available,Not available,Histology not stated; very small; did not replicate
+"TCGA-UCEC all subtypes (RSEM, subtype check)","RNA-seq (RSEM, cBioPortal; 714 genes)","381 (endometrioid, grade G1-G3)",CN-low 113/27; MSI 65/76; POLE 16/29; CN-high 11/44 (G1/G2 vs G3),Not adjusted,TCGA subtypes,Age-adjusted; reduced gene set

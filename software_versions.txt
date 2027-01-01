@@ -1,0 +1,17 @@
+Software versions reported in the manuscript
+============================================
+
+R: 4.6.1
+DESeq2: 1.54.2
+apeglm: version not recorded
+limma: version not recorded
+
+Python: 3.12
+PyDESeq2: 0.7.0 (initial analyses; not imported by the deposited scripts)
+gseapy, numpy, pandas, scipy, statsmodels, matplotlib, scikit-learn, lifelines:
+versions not recorded
+
+This is a record of the reported versions, not captured sessionInfo() output.
+To record the current environment, run:
+  Rscript -e 'sessionInfo(); print(sapply(c("DESeq2","apeglm","limma"), function(p) as.character(packageVersion(p))))'
+  python -m pip freeze
